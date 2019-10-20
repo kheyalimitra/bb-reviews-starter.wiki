@@ -1,8 +1,9 @@
 ## Overview
 Welcome to the Bulletin Board Reviews Starter Project Wiki of Super Team 1! 
-Features of this project have been picked from the challenges in https://github.wdf.sap.corp/cloud-native-bootcamp/info/tree/master/challenges and have been implemented by following sub teams. 
+Features of this project have been picked from the challenges in [Challenges](https://github.wdf.sap.corp/cloud-native-bootcamp/info/tree/master/challenges) and have been implemented by following sub teams. 
 
 * #### Team 1 Neo
+   Implemented features: [Automatic Scaling](https://github.com/kheyalimitra/bb-reviews-starter/wiki/Automatic-Scaling)
 
 * #### Team 2 Endurance
 
