@@ -1,4 +1,6 @@
 ### 1. Overview
+This feature is implemented by Team 1 Neo.
+
 Vertical Scaling refers to increase clock frequency, memory or disk space when we have performance issue for our applications, it’s easy but limited. As sometimes we cannot improve the hardware anymore, therefore, we need to automatically increase the number of instances by horizontal scaling.
 
 ### 2. Solution
