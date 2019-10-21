@@ -8,7 +8,7 @@ This feature is implemented by Team 2 Endurance and is based on this [Cloud Nati
 > * downstream calls are expensive: when the "reviews" service is slow, or when the "ads" service needs to do multiple calls to other services synchronously, it will impact the response time of the "ads" service
 
 ### 2. Solution
-Decouple the "ads" and "reviews" services using asynchronous messaging via [AMQP](https://www.amqp.org/).
+Decouple the ["ads"](https://github.wdf.sap.corp/cloud-native-bootcamp/bulletinboard-ads) and ["reviews"](https://github.wdf.sap.corp/cloud-native-bootcamp/bulletinboard-reviews) services using asynchronous messaging via [AMQP](https://www.amqp.org/).
 
 ### 3. Implementation Details
 * The "ads" service has access to a new table called "avgRating", which stores the average rating for each reviewee.
