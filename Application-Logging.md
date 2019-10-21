@@ -20,7 +20,9 @@ o	Do a post mortem analysis during this period, if needed. In the Neo and Cloud 
 
 ## Installation
 npm install cf-nodejs-logging-support
-Usage
+
+## Usage
+
 Minimal Example
 var express = require('express');
 var log = require('cf-nodejs-logging-support');
