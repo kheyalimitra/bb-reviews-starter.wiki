@@ -20,14 +20,16 @@ o	create new applications adding “green” to the existing application names
 o	create temporary routes to the green applications
  
 o	interrupt the process showing a message, such as: Output Code
-Process needs additional user input
-Use "cf bg-deploy -i 469520 -a resume" to resume the process
-Use "cf bg-deploy -i 469520 -a abort" to abort the process
+### Process needs additional user input
+### Use "cf bg-deploy -i 469520 -a resume" to resume the process
+### Use "cf bg-deploy -i 469520 -a abort" to abort the process
 3.	Test the green version using the temporary routes
-4.	If you do not want to make the green version available, stop the process. Note that this will not automatically remove the green versions and the temporary routes. If you want to make it productive, choose Resume.
+4.	If you do not want to make the green version available, stop the process. 
+
+Note that this will not automatically remove the green versions and the temporary routes. If you want to make it productive, choose Resume.
+
 This will:
 o	map the productive routes to your green versions
- 
 o	delete the temporary routes
 o	delete the “blue” applications, which were productive before
  
