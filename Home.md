@@ -13,4 +13,4 @@ Features of this project have been picked from the challenges in [Challenges](ht
    [Blue Green Deployment](https://github.com/kheyalimitra/bb-reviews-starter/wiki/Blue-Green-Deployment)
 
 * #### Team 4 Inception
-
+   Implemented features: [Dockerize the services](https://github.com/kheyalimitra/bb-reviews-starter/wiki/Dockerize-the-services) and [Release Toggles](https://github.com/kheyalimitra/bb-reviews-starter/wiki/Release-Toggles)
