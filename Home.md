@@ -6,6 +6,7 @@ Features of this project have been picked from the challenges in [Challenges](ht
    Implemented features: [Automatic Scaling](https://github.com/kheyalimitra/bb-reviews-starter/wiki/Automatic-Scaling)
 
 * #### Team 2 Endurance
+   Implemented features: [Decouple Services](https://github.com/kheyalimitra/bb-reviews-starter/wiki/Decouple-Services)
 
 * #### Team 3 Interstellar
 
