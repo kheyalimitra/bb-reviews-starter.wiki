@@ -24,7 +24,9 @@ Decouple the "ads" and "reviews" services using asynchronous messaging via [AMQP
 ### 4. Next Steps
 * Deploy the "ads" and "reviews" services to Cloud Foundry and bind them to a RabbitMQ service instance (we only developed locally so far).
 
-* Replace the REST API call fallback with another AMQP message exchange (making the relationship between the services bi-directional).
+* Replace the REST API call fallback with another AMQP message exchange, making the relationship between the services bi-directional.
+
+* Cache the average rating in "ads" instead of storing it into a database table, which would improve performance.
 
 
 
