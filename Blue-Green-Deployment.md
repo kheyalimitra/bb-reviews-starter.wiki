@@ -14,6 +14,7 @@ If there are already installed applications, “blue” will be added to the exi
 o	create productive routes to the blue applications
  
 2.	Deploy your updated MTA (the green version) by executing the cf bg-deploy <your-mta-archive-v2> command.
+
 The first action is that all MTA services are updated. The changes between the old and the new versions must be compatible. For example, the changes between the old and the new versions of the database tables, UAA configurations and so on.
 This will:
 o	create new applications adding “green” to the existing application names
@@ -29,6 +30,7 @@ o	interrupt the process showing a message, such as: Output Code
 Note that this will not automatically remove the green versions and the temporary routes. If you want to make it productive, choose Resume.
 
 This will:
+
 o	map the productive routes to your green versions
 o	delete the temporary routes
 o	delete the “blue” applications, which were productive before
