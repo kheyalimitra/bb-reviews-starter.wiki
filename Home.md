@@ -9,7 +9,7 @@ Features of this project have been picked from the challenges in [Challenges](ht
    Implemented features: [Decouple Services](https://github.com/kheyalimitra/bb-reviews-starter/wiki/Decouple-Services)
 
 * #### Team 3 Interstellar
-   Implemented features: [Application Logging](https://github.com/kheyalimitra/bb-reviews-starter/wiki/Application-Logging)
+   Implemented features: [Application Logging](https://github.com/kheyalimitra/bb-reviews-starter/wiki/Application-Logging) and
    [Blue Green Deployment](https://github.com/kheyalimitra/bb-reviews-starter/wiki/Blue-Green-Deployment)
 
 * #### Team 4 Inception
