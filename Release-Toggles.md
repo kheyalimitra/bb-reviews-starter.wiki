@@ -1,0 +1,3 @@
+We have implemented release toggles by consuming the [Feature Flags Service](https://help.sap.com/viewer/2250efa12769480299a1acd282b615cf/Cloud/en-US/) from SAP Cloud Platform. It is a Cloud Foundry Service that can be configured by an administrator and then consumed by the application service.
+
+To demonstrate the capabilities of this we have implemented one release flag that controls the availability of the creation and retrieval of the reviews API. If the feature is enabled user is able to retrieve and create reviews and vice versa is possible. Appropriate logs are also generated for the two states of the flag.
