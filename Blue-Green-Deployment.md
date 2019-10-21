@@ -9,8 +9,10 @@ Prerequisites
 ## Procedure
 1.	Deploy your initial MTA (the blue version) by executing the cf bg-deploy <your-mta-archive-v1> command.
 This will:
+
 o	create new applications
 If there are already installed applications, “blue” will be added to the existing application names.
+
 o	create productive routes to the blue applications
  
 2.	Deploy your updated MTA (the green version) by executing the cf bg-deploy <your-mta-archive-v2> command.
@@ -32,7 +34,9 @@ Note that this will not automatically remove the green versions and the temporar
 This will:
 
 o	map the productive routes to your green versions
+
 o	delete the temporary routes
+
 o	delete the “blue” applications, which were productive before
  
 
