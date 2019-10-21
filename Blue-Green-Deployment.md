@@ -19,7 +19,9 @@ o	create productive routes to the blue applications
 
 The first action is that all MTA services are updated. The changes between the old and the new versions must be compatible. For example, the changes between the old and the new versions of the database tables, UAA configurations and so on.
 This will:
+
 o	create new applications adding “green” to the existing application names
+
 o	create temporary routes to the green applications
  
 o	interrupt the process showing a message, such as: Output Code
